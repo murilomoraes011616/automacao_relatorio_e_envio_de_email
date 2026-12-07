@@ -38,13 +38,12 @@ print("--------")
 print("--------")
 lista_emails = [
     "rafael.gomes@greentech.log.br",
-    "paulo.chequetti@greentech.log.br",
     "ariel.rosenblatt@greentech.log.br",
     "felipe.andriolo@greentech.log.br",
     "marcelo.mota@greentech.log.br",
 ]
 mail.To = ";".join(lista_emails) #lista de destinatarios do email, o join formaata cada valor entre ;, pois e o formato que o COM do outlook aceita 
-destinatarios = mail.to 
+destinatarios = mail.To 
 print(f"5 - os destinatarios dos email são: {destinatarios}")
 print("--------")
 
